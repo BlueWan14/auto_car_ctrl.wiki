@@ -9,4 +9,5 @@ Welcome to the auto_car_ctrl wiki!
 [How to install this package ?](Sofware#package-installation)
 
 # Use the package
-[How to use the package](Using-package)
+You can launch the program in three ways :
+- [Full program](Using-package#Full-program) =>
