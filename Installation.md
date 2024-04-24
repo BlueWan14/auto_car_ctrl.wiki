@@ -1,15 +1,13 @@
 # Hardware
 ## Requierments
-- Raspberry PI 4[^3]
-- Arduino Mega 2560[^3]
+- Raspberry PI 4
+- Arduino Mega 2560
 - Lidar X4 from ydlidar
 - TAMAYA car
 
-[^3]: equivalent or better configuration
-
 ## Connections
-Please look at the [electrical schematic](electrical_schematic.png).
-
+Please look at the [electrical schematic](electrical_schematic.png).  
+[](electrical_schematic.png)
 
 # Sofware
 ## Requierments
