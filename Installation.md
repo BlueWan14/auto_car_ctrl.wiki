@@ -6,8 +6,7 @@
 - TAMAYA car
 
 ## Connections
-Please look at the [electrical schematic](electrical_schematic.png).  
-[](electrical_schematic.png)
+Please look at the [electrical schematic](electrical_schematic.png).
 
 # Sofware
 ## Requierments
