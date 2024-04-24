@@ -18,7 +18,7 @@ This command will launch the entire program. That include lidar and arduino proc
 ```
 roslaunch auto_car_ctrl auto_car_ctrl_node.launch
 ```
-This command will launch the three nodes inside this package only. It is usefull for testing the program with a rosbag. You can find some records on the official track [here](./rosbags/).  
+This command will launch the three nodes inside this package only. It is usefull for testing the program with a rosbag. You can find some records on the official track [here](https://github.com/BlueWan14/auto_car_ctrl/tree/main/rosbags).  
  
 **Possible arguments :**  
 - `dist_follow_wall:=[decimal number]` => Distance minimal between the lidar and the wall in meter that the car needs to keep. *By default set to `0.15`.*  
@@ -42,7 +42,7 @@ rosbag play -l ~/catkin_ws/src/auto_car_ctrl/rosbags/[NameOfTheRosbag].bag --top
 ```
 roslaunch auto_car_ctrl lidar_process.launch
 ```
-This command will launch the three nodes inside this package only. It is usefull for testing the program with a rosbag. You can find some records on the official track [here](./rosbags/).  
+This command will launch the three nodes inside this package only. It is usefull for testing the program with a rosbag. You can find some records on the official track [here](https://github.com/BlueWan14/auto_car_ctrl/tree/main/rosbags).  
  
 **Possible arguments :**  
 - `dist_follow_wall:=[decimal number]` => Distance minimal between the lidar and the wall in meter that the car needs to keep. *By default set to `0.15`.*  
