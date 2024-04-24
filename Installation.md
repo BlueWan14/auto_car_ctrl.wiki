@@ -6,7 +6,7 @@
 - TAMAYA car
 
 ## Connections
-Please look at the [electrical schematic](electrical_schematic.png).
+Please look at the [electrical schematic](https://github.com/BlueWan14/auto_car_ctrl/blob/main/electrical_schematic.png).
 
 # Sofware
 ## Requierments
@@ -31,4 +31,4 @@ Then use this command to compile ROS libraries for Arduino :
 ```
 rosrun rosserial_arduino make_libraries.py ~/sketchbook/libraries/
 ```
-And upload [car_motors.ino](./car_motors/car_motors.ino) in the Arduino card with the Arduino IDE.
+And upload [car_motors.ino](https://github.com/BlueWan14/auto_car_ctrl/blob/main/car_motors/car_motors.ino) in the Arduino card with the Arduino IDE.
