@@ -7,6 +7,7 @@
 
 ## Connections
 Please look at the [electrical schematic](https://github.com/BlueWan14/auto_car_ctrl/blob/main/electrical_schematic.png).
+![](https://github.com/BlueWan14/auto_car_ctrl/blob/main/electrical_schematic.png)
 
 # Sofware
 ## Requierments
