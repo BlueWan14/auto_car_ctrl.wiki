@@ -9,7 +9,7 @@ Welcome to the auto_car_ctrl wiki!
 [How to install this package ?](Sofware#package-installation)
 
 # Use the package
-You can launch the program in three ways :
-- [Full program](Using-package#full-program)
+You can launch the package in three ways :
+- [Full package](Using-package#full-program)
 - [Raspberry's nodes only](Using-package#raspberrys-nodes-only)
 - [Lidar processing only](Using-package#lidar-processing-only)
