@@ -10,4 +10,6 @@ Welcome to the auto_car_ctrl wiki!
 
 # Use the package
 You can launch the program in three ways :
-- [Full program](Using-package#Full-program) =>
+- [Full program](Using-package#full-program)
+- [Raspberry's nodes only](Using-package#raspberrys-nodes-only)
+- [Lidar processing only](Using-package#lidar-processing-only)
