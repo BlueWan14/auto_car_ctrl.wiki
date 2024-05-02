@@ -19,4 +19,4 @@ You can launch the package in three ways :
 ![topics links graph]()  
 
 ### Decisions trees
-![cmd_vel_node's decision tree](main/ArbreDecision_AutoCar_ParisSaclay/cmd_vel_node.png) 
+![cmd_vel_node's decision tree](auto_car_ctrl/blob/main/ArbreDecision_AutoCar_ParisSaclay/cmd_vel_node.png) 
