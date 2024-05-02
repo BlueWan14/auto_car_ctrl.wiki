@@ -15,7 +15,7 @@ You can launch the package in three ways :
 - [Lidar processing only](Use-the-package#lidar-processing-only)
 
 # How it works
-### Topics links :  
+Topics links :  
 ![topics links graph]()  
 
 [Decisions trees](Decision-trees)
