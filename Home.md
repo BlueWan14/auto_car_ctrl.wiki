@@ -18,4 +18,4 @@ You can launch the package in three ways :
 Topics links :  
 ![topics links graph]()  
 
-[Decisions trees](Decision-trees)
+All explanations on path finding are [here](Decision-trees).
