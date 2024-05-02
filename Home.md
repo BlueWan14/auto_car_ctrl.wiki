@@ -18,4 +18,4 @@ You can launch the package in three ways :
 Topics links :  
 ![topics links graph]()  
 
-All explanations on path finding are [here](Decision-trees).
+You can find wanted process for each program [here](Decision-trees).
