@@ -16,6 +16,6 @@ You can launch the package in three ways :
 
 # How it works
 Topics links :  
-![topics links graph]()  
+![topics links graph](https://github.com/BlueWan14/auto_car_ctrl/blob/main/electrical_schematic.png)  
 
 You can find wanted process for each program [here](Decision-trees).
