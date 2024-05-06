@@ -1,4 +1,4 @@
-# Requierments
+# Requirerments
 - [ROS noetic](https://wiki.ros.org/ROS)
 - [ydlidar ros driver package](https://www.ydlidar.com/dowfile.html?cid=5&type=2)
 - [serial ros driver package](https://github.com/ros-drivers/rosserial)
