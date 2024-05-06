@@ -17,5 +17,6 @@ You can launch the package in three ways :
 # How it works
 Topics links :  
 ![topics links graph](https://github.com/BlueWan14/auto_car_ctrl/blob/main/resources/rosgraph.png)  
-
+_Objects inside circles are nodes  
+Objects inside squares are topics_  
 You can find wanted process for each program [here](Decision-trees).
