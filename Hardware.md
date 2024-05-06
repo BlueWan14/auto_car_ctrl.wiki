@@ -1,4 +1,4 @@
-# Requierments
+# Requirerments
 - Raspberry PI 4
 - Arduino Mega 2560
 - Lidar X4 from ydlidar
