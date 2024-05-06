@@ -2,6 +2,7 @@
 - [ROS noetic](https://wiki.ros.org/ROS)
 - [ydlidar ros driver package](https://www.ydlidar.com/dowfile.html?cid=5&type=2)
 - [serial ros driver package](https://github.com/ros-drivers/rosserial)
+- [timed_roslaunch package](https://wiki.ros.org/timed_roslaunch)
 - [Arduino IDE](https://www.arduino.cc/en/software)
 
 # Package installation
