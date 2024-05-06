@@ -6,7 +6,7 @@ Welcome to the auto_car_ctrl ROS package wiki!
 [How to connect the components ?](Hardware#Connections)
 ### Software
 [What softwares are necessary ?](Software#Requirerments)  
-[How to install this package ?](Sofware#package-installation)
+[How to install this package ?](Software#package-installation)
 
 # Use the package
 You can launch the package in three ways :
