@@ -2,7 +2,7 @@ Welcome to the auto_car_ctrl ROS package wiki!
 
 # Installation guide
 ### Hardware
-[What is the components ?](Hardware#requierments)  
+[What is the components ?](Hardware#requirerments)  
 [How to connect the components ?](Hardware#Connections)
 ### Software
 [What softwares are necessary ?](Software#Requirerments)  
