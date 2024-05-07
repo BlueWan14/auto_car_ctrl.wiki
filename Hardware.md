@@ -5,4 +5,4 @@
 - TAMAYA car
 
 # Connections
-![Wire schematic](https://github.com/BlueWan14/auto_car_ctrl/blob/main/electrical_schematic.png)
+![Wire schematic](https://github.com/BlueWan14/auto_car_ctrl/blob/main/resources/electrical_schematic.png)
