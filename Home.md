@@ -16,7 +16,7 @@ You can launch the package in three ways :
 
 # How it works
 Topics links :  
-![topics links graph](https://github.com/BlueWan14/auto_car_ctrl/blob/main/resources/rosgraph.png)  
+![topics links graph](https://github.com/BlueWan14/auto_car_ctrl/blob/main/resources/Img/rosgraph.png)  
 _Objects inside circles are **nodes**  
 Objects inside squares are **topics**_  
 
