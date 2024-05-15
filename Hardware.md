@@ -1,5 +1,5 @@
 # Requirerments
-## Minimal configuration
+## Recommended configuration
 - Raspberry PI 4 (or higher)
 - Arduino Mega 2560
 - Lidar (working with ROS)
