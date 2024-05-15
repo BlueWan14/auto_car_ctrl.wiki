@@ -22,4 +22,4 @@
 - Ultra-sound sensor HC-SR04 - [Documentation](https://github.com/BlueWan14/auto_car_ctrl/blob/main/resources/DataSheet/DataSheet_HC-SR04.pdf)
 
 # Connections
-![Wire schematic](https://github.com/BlueWan14/auto_car_ctrl/blob/main/resources/electrical_schematic.png)
+![Wire schematic](https://github.com/BlueWan14/auto_car_ctrl/blob/main/resources/Img/electrical_schematic.png)
